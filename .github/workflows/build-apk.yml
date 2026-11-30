@@ -31,6 +31,13 @@ jobs:
       - name: Build web app
         run: npm run build
 
+      - name: Check Capacitor config
+        run: |
+          pwd
+          ls -la
+          cat capacitor.config.json
+          npx cap config
+
       - name: Add Android
         run: npx cap add android
 
