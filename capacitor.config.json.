@@ -1,0 +1,6 @@
+{
+  "appId": "com.nix.link",
+  "appName": "LINK",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
